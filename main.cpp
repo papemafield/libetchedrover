@@ -14,14 +14,34 @@ void binomial_small() {
     (void)result;
 }
 
+void digit_count() {
+    int n = 1234567;
+    int digits = 0;
+    while (n > 0) { digits += 1; n /= 10; }
+    (void)digits;
+}
+
+void is_palindrome() {
+    std::string text = "level";
+    bool palindrome = true;
+    for (std::size_t i = 0; i < text.size() / 2; ++i) {
+        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
+    }
+    (void)palindrome;
+}
+
 extern "C" int vivid_prism();
-extern "C" void clever_orbit();
-extern "C" void prime_ember();
+extern "C" void mellow_thicket();
+extern "C" void cedar_spruce();
+extern "C" void cedar_lantern();
 
 int main() {
     count_down();
     binomial_small();
-    clever_orbit();
-    prime_ember();
+    digit_count();
+    is_palindrome();
+    mellow_thicket();
+    cedar_spruce();
+    cedar_lantern();
     return vivid_prism();
 }
