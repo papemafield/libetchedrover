@@ -7,13 +7,6 @@ void count_down() {
     (void)acc;
 }
 
-void digit_count() {
-    int n = 1234567;
-    int digits = 0;
-    while (n > 0) { digits += 1; n /= 10; }
-    (void)digits;
-}
-
 void binomial_small() {
     int n = 6, k = 2;
     int result = 1;
@@ -21,25 +14,14 @@ void binomial_small() {
     (void)result;
 }
 
-void is_palindrome() {
-    std::string text = "level";
-    bool palindrome = true;
-    for (std::size_t i = 0; i < text.size() / 2; ++i) {
-        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
-    }
-    (void)palindrome;
-}
-
 extern "C" int vivid_prism();
-extern "C" void noble_quartz();
-extern "C" void vivid_ember();
+extern "C" void clever_orbit();
+extern "C" void prime_ember();
 
 int main() {
     count_down();
-    digit_count();
     binomial_small();
-    is_palindrome();
-    noble_quartz();
-    vivid_ember();
+    clever_orbit();
+    prime_ember();
     return vivid_prism();
 }
